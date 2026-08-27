@@ -1,0 +1,40 @@
+	INICIO
+	
+	Definir nota1, nota2, nota3, nota4, nota5, nota6, nota7 Como Real;
+	Definir N1, N2, N3, N4, N5, N6, N7 Como Real;
+	Definir NotapreFinal, Notafinal Como Real;
+
+	Escribir "dijite su nota1"; 
+	Leer nota1
+	Escribir "dijite su nota2"; 
+	Leer nota2
+	Escribir "dijite su nota3"; 
+	Leer nota3
+	Escribir "dijite su nota4"; 
+	Leer nota4
+	Escribir "dijite su nota5"; 
+	Leer nota5
+	Escribir "dijite su nota6"; 
+	Leer nota6
+	Escribir "dijite su nota7"; 
+	Leer nota7
+
+	N1 = 0.10
+	N2 = 0.15
+	N3 = 0.20
+	N4 = 0.15
+	N5 = 0.15
+	N6 = 0.05
+	N7 = 0.20
+
+	NotapreFinal = nota1 * N1 + nota2 *N2 + nota3 * N3 + nota4 * N4 + nota5 * N5 + nota6 * N6 + nota7 * N7
+	Notafinal = NotapreFinal
+
+	Escribir "Aprobo el curso, felicitaciones";
+	Si Notafinal >=3  Entonces
+		Escribir "Aprobo el curso, felicitaciones";
+	SiNo Escribir "Desaprobo el curso"
+		
+	FinSi
+
+FIN

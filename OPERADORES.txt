@@ -1,0 +1,21 @@
+INICIO
+X = 2
+Escribir "Ingrese Y:"
+Leer Y
+
+Resultado = X + Y   
+    Escribir "Suma:" Resultado
+
+Resultado = Resultado * X
+    Escribir "Multiplicacion:" Resultado
+
+Resultado = Resultado - X
+    Escribir "Resta:" Resultado
+
+Resultado = Resultado / X
+    Escribir "Division:" Resultado
+
+Resultado = Resultado % X
+    Escribir "Modulo:" Resultado
+
+FIN
